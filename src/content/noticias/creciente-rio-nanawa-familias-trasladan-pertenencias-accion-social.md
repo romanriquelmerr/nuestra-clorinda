@@ -4,7 +4,7 @@ titulo: "Creciente en Nanawa: familias de la costa trasladan sus pertenencias
   ante el avance del agua"
 bajada: Personal de Acción Social de la Municipalidad colabora con el traslado
   de muebles y objetos personales. Los niveles de los ríos continúan en ascenso.
-imagen: rk1jpq.webp
+imagen: mmrxzle9.webp
 categoria: region
 fecha: 2026-12-02T09:56:00-03:00
 autor: Redacción
