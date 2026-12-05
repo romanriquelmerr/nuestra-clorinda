@@ -8,8 +8,8 @@ imagen: 936037805_1052506184537772_8022344308973074206_n.webp
 categoria: sociedad
 fecha: 2026-12-05T10:51:00-03:00
 autor: Redacción
-destacada: false
-ultimaHora: false
+destacada: true
+ultimaHora: true
 borrador: false
 ---
 El río Paraguay superó el nivel de alerta en el puerto de Pilcomayo. Según el último registro de Prefectura Pilcomayo, a las 6:00 de este sábado 5 de diciembre marcaba 5,49 metros, 14 centímetros por encima de los 5,35 metros que fijan el estado de alerta. El registro anterior, de las 0:00, había sido de 5,44 metros.
