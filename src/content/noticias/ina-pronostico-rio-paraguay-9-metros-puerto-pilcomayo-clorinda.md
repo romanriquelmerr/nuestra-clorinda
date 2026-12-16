@@ -25,10 +25,10 @@ etiquetas:
   - evacuados
   - emergencia hídrica
 ---
-**Clorinda, Formosa.-** El Instituto Nacional del Agua (INA) anticipa que el río Paraguay continuará subiendo en los próximos días y que podría acercarse a los **9,50 metros en Puerto Pilcomayo** hacia el 22 de diciembre, según la curva de previsión difundida por el organismo. La proyección genera máxima preocupación en Clorinda y en toda la región fronteriza, donde ya hay cientos de familias evacuadas y barrios anegados.
+**Clorinda, Formosa.-** El Instituto Nacional del Agua (INA) anticipa que el río Paraguay continuará subiendo en los próximos días y que podría acercarse a los **9,50 metros en Puerto Pilcomayo** a fines de diciembre, según la curva de previsión difundida por el organismo. La proyección genera máxima preocupación en Clorinda y en toda la región fronteriza, donde ya hay cientos de familias evacuadas y barrios anegados.
 
 **La proyección del INA.**
-De acuerdo con los registros observados y las proyecciones del organismo, el río mantiene una marcada tendencia ascendente. Después de superar los 6 metros —nivel establecido como referencia para la etapa de evacuación—, la altura continuó aumentando hasta ubicarse por encima de los 7 metros. El gráfico difundido por el INA muestra que el río podría alcanzar aproximadamente los **8 metros el 17 de diciembre**, superar los **8,50 metros hacia el 19** y acercarse a los **9,50 metros alrededor del 22 de diciembre**. Se trata de valores pronosticados y no de registros confirmados, por lo que deberán seguirse las actualizaciones oficiales.
+De acuerdo con los registros observados y las proyecciones del organismo, el río mantiene una marcada tendencia ascendente. Después de superar los 6 metros —nivel establecido como referencia para la etapa de evacuación—, la altura continuó aumentando hasta ubicarse por encima de los 7 metros. El gráfico difundido por el INA muestra que el río podría alcanzar aproximadamente los **8 metros el 17 de diciembre**, superar los **8,50 metros hacia el 19** y acercarse a los **9,50 metros a fines de diciembre**. Se trata de valores pronosticados y no de registros confirmados, por lo que deberán seguirse las actualizaciones oficiales.
 
 **La situación actual en Clorinda.**
 El 14 de diciembre, el río Paraguay alcanzó los **7,20 metros** en la ciudad, según informó el intendente Ariel Caniza, lo que representa **1,20 metros por encima** de la cota de evacuación de Puerto Pilcomayo (6,00 metros). El río subió casi **5 metros** desde el 21 de noviembre, cuando registraba 2,42 metros.
