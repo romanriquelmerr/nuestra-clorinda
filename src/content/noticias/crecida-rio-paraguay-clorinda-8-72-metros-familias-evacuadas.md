@@ -7,7 +7,7 @@ bajada: El hidrómetro de Puerto Pilcomayo marcó 8,72 metros en la lectura de l
   por el Comando de Emergencia. El río subió 21 centímetros en 24 horas y hay
   1.123 familias evacuadas. Personal trabaja en el Bolsón Grande para atender
   una filtración.
-imagen: aeojrhfue6ewvbaum4gty0qcapugthz_y2yzrkcy47t52uqbpxljxhjbn7xepoibubkxp12ipq4g4nbucjuzbv9ncz0ycqud_55525md71f4zy2yksnwyrvov0i9h9cqvz5yg5lknszilgis6v11en2nn8s9cei2yj7dzuxbonv2ua-s512-rw.webp
+imagen: ind.webp
 categoria: sociedad
 fecha: 2026-12-20T20:03:00-03:00
 autor: Redacción
