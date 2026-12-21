@@ -30,7 +30,7 @@ etiquetas:
 
 **La escuela 427, en el barrio Itatí**
 
-La Escuela N° 427. El establecimiento se suma así a los puntos de asistencia que el Municipio y la Provincia disponen para las familias afectadas por la emergencia hídrica.
+La Escuela N° 427 está ubicada en el barrio Itatí y funciona como centro de evacuados en ese sector. El establecimiento se suma así a los puntos de asistencia que el Municipio y la Provincia disponen para las familias afectadas por la emergencia hídrica.
 
 **La escuela 195 y la ex Escuela Redonda**
 
@@ -46,4 +46,8 @@ Además de las escuelas mencionadas, funcionan como centros de evacuados la Escu
 
 La habilitación de estos refugios se produce mientras el río Paraguay mantiene un nivel crítico en Puerto Pilcomayo. El barrio Itatí es uno de los sectores que registró evacuaciones por las últimas precipitaciones.
 
-Las autoridades recuerdan que la emergencia hídrica está declarada y que funciona un Comando de Emergencia. Para consultas, el Comando difundió el WhatsApp **3718-688777**. Antes de trasladarse a un refugio, conviene consultar si hay lugar disponible en cada centro.
+Las autoridades recuerdan que la emergencia hídrica está declarada y que funciona un Comando de Emergencia. Antes de trasladarse a un refugio, conviene consultar si hay lugar disponible en cada centro.
+
+# **Contactos oficiales**
+
+Emergencias **911**, Bomberos **100**, Defensa Civil **103**, Prefectura Naval **106** y emergencias médicas **107**.
